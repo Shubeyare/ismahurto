@@ -1,0 +1,25 @@
+Book Cover Image Instructions
+============================
+
+To complete the book cover integration, please:
+
+1. Save your book cover image as "book-cover.jpg" in the same directory as index.html
+2. The image should be in JPG, PNG, or WebP format
+3. Recommended dimensions: 600x900 pixels (2:3 aspect ratio) for best quality
+4. The image will automatically scale and maintain the 3D book effect
+
+Alternative image names you can use:
+- book-cover.jpg
+- book-cover.png  
+- book-cover.webp
+- ismahurto-cover.jpg
+
+If you use a different filename, update the src attribute in index.html:
+<img src="your-filename.jpg" alt="Ismahurto Book Cover" class="book-cover-image" />
+
+The CSS will automatically handle:
+- Proper scaling and aspect ratio
+- 3D book spine effect
+- Hover animations
+- Responsive design for mobile devices
+

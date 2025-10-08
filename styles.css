@@ -12,7 +12,9 @@ body {
   background: #ffffff;
   overflow-x: hidden;
   scroll-behavior: smooth;
-  font-feature-settings: "kern" 1, "liga" 1;
+  font-feature-settings:
+    "kern" 1,
+    "liga" 1;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -20,15 +22,14 @@ body {
 
 /* Grid Background */
 body::before {
-  content: '';
+  content: "";
   position: fixed;
   top: 0;
   left: 0;
   width: 100%;
   height: 100%;
-  background-image: 
-    linear-gradient(rgba(0,0,0,0.025) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(0,0,0,0.025) 1px, transparent 1px);
+  background-image: linear-gradient(rgba(0, 0, 0, 0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 0, 0, 0.025) 1px, transparent 1px);
   background-size: 32px 32px;
   pointer-events: none;
   z-index: -1;
@@ -67,7 +68,7 @@ body::before {
   border: 1px solid #e8e8e8;
   background: rgba(255, 255, 255, 0.98);
   backdrop-filter: blur(20px);
-  box-shadow: 
+  box-shadow:
     0 8px 32px rgba(0, 0, 0, 0.04),
     0 2px 8px rgba(0, 0, 0, 0.02),
     inset 0 1px 0 rgba(255, 255, 255, 0.8);
@@ -84,7 +85,7 @@ body::before {
 }
 
 .content-wrapper::before {
-  content: '';
+  content: "";
   position: absolute;
   left: 50%;
   top: 0;
@@ -129,7 +130,7 @@ body::before {
   border: 2px solid #e5e5e5;
   border-radius: 4px;
   overflow: hidden;
-  box-shadow: 
+  box-shadow:
     0 16px 48px rgba(0, 0, 0, 0.08),
     0 4px 16px rgba(0, 0, 0, 0.04),
     0 1px 4px rgba(0, 0, 0, 0.02);
@@ -138,7 +139,7 @@ body::before {
 }
 
 .book-cover:hover .book-front {
-  box-shadow: 
+  box-shadow:
     0 24px 64px rgba(0, 0, 0, 0.12),
     0 8px 24px rgba(0, 0, 0, 0.06),
     0 2px 8px rgba(0, 0, 0, 0.04);
@@ -233,13 +234,18 @@ body::before {
 }
 
 .detail-item::before {
-  content: '';
+  content: "";
   position: absolute;
   left: -100%;
   top: 0;
   width: 100%;
   height: 100%;
-  background: linear-gradient(90deg, transparent, rgba(0,0,0,0.02), transparent);
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(0, 0, 0, 0.02),
+    transparent
+  );
   transition: left 0.5s ease;
 }
 
@@ -317,13 +323,18 @@ body::before {
 }
 
 .cta-button::before {
-  content: '';
+  content: "";
   position: absolute;
   top: 0;
   left: -100%;
   width: 100%;
   height: 100%;
-  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent);
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.4),
+    transparent
+  );
   transition: left 0.6s ease;
 }
 
@@ -408,13 +419,18 @@ body::before {
 }
 
 .social-link::before {
-  content: '';
+  content: "";
   position: absolute;
   top: 0;
   left: 0;
   width: 100%;
   height: 100%;
-  background: linear-gradient(45deg, transparent, rgba(0,0,0,0.02), transparent);
+  background: linear-gradient(
+    45deg,
+    transparent,
+    rgba(0, 0, 0, 0.02),
+    transparent
+  );
   transform: translateX(-100%);
   transition: transform 0.4s ease;
 }
@@ -463,7 +479,7 @@ body::before {
 }
 
 .additional-content::before {
-  content: '';
+  content: "";
   position: absolute;
   top: 0;
   left: 0;
@@ -509,7 +525,7 @@ body::before {
 }
 
 .copyright-section::before {
-  content: '';
+  content: "";
   position: absolute;
   top: 0;
   left: 0;
@@ -568,7 +584,7 @@ body::before {
 }
 
 .copyright-link::after {
-  content: '';
+  content: "";
   position: absolute;
   bottom: -2px;
   left: 0;
@@ -589,7 +605,8 @@ body::before {
 /* Animations - Simplified for minimalist design */
 
 @keyframes bounce {
-  0%, 100% {
+  0%,
+  100% {
     transform: translateY(0);
   }
   50% {

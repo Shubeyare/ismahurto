@@ -245,6 +245,8 @@ document.addEventListener("DOMContentLoaded", function () {
   setInterval(updateCountdown, 1000);
   updateCountdown(); // Initial call
 
+
+
   // Gallery orientation detection and lazy loading
   const galleryItems = document.querySelectorAll('.gallery-item');
   if (galleryItems.length) {

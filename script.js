@@ -88,15 +88,14 @@ document.addEventListener("DOMContentLoaded", function () {
 
   // Initialize typing effect for the main title (optional)
   // Uncomment the lines below if you want a typing effect
- 
-    const mainTitle = document.querySelector('.title-line-1');
-    if (mainTitle) {
-        const originalText = mainTitle.textContent;
-        setTimeout(() => {
-            typeWriter(mainTitle, originalText, 150);
-        }, 1000);
-    }
 
+  const mainTitle = document.querySelector(".title-line-1");
+  if (mainTitle) {
+    const originalText = mainTitle.textContent;
+    setTimeout(() => {
+      typeWriter(mainTitle, originalText, 150);
+    }, 1000);
+  }
 
   // Enhanced entrance animations with staggered timing
   const observerOptions = {
@@ -126,23 +125,27 @@ document.addEventListener("DOMContentLoaded", function () {
   });
 
   // Separate observer for copyright section with different settings
-  const copyrightObserver = new IntersectionObserver(function (entries) {
-    entries.forEach((entry) => {
-      if (entry.isIntersecting) {
-        entry.target.style.opacity = "1";
-        entry.target.style.transform = "translateY(0)";
-      }
-    });
-  }, {
-    threshold: 0.1,
-    rootMargin: "0px 0px -20px 0px"
-  });
+  const copyrightObserver = new IntersectionObserver(
+    function (entries) {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.style.opacity = "1";
+          entry.target.style.transform = "translateY(0)";
+        }
+      });
+    },
+    {
+      threshold: 0.1,
+      rootMargin: "0px 0px -20px 0px",
+    }
+  );
 
   const copyrightContent = document.querySelector(".copyright-content");
   if (copyrightContent) {
     copyrightContent.style.opacity = "0";
     copyrightContent.style.transform = "translateY(20px)";
-    copyrightContent.style.transition = "opacity 0.6s ease, transform 0.6s ease";
+    copyrightContent.style.transition =
+      "opacity 0.6s ease, transform 0.6s ease";
     copyrightObserver.observe(copyrightContent);
   }
 
@@ -202,9 +205,9 @@ document.addEventListener("DOMContentLoaded", function () {
     `;
   document.head.appendChild(style);
 
-  // Countdown timer (optional feature)
+  // Countdown timer functionality
   function updateCountdown() {
-    const eventDate = new Date("October 9, 2024 18:00:00").getTime();
+    const eventDate = new Date("October 16, 2025 18:30:00").getTime();
     const now = new Date().getTime();
     const distance = eventDate - now;
 
@@ -216,14 +219,69 @@ document.addEventListener("DOMContentLoaded", function () {
       const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
       const seconds = Math.floor((distance % (1000 * 60)) / 1000);
 
-      // You can add a countdown display element and update it here
-      // Example: document.getElementById('countdown').innerHTML = `${days}d ${hours}h ${minutes}m ${seconds}s`;
+      const daysElement = document.getElementById('days');
+      const hoursElement = document.getElementById('hours');
+      const minutesElement = document.getElementById('minutes');
+      const secondsElement = document.getElementById('seconds');
+
+      if (daysElement) daysElement.textContent = String(days).padStart(2, '0');
+      if (hoursElement) hoursElement.textContent = String(hours).padStart(2, '0');
+      if (minutesElement) minutesElement.textContent = String(minutes).padStart(2, '0');
+      if (secondsElement) secondsElement.textContent = String(seconds).padStart(2, '0');
+    } else {
+      const countdownElements = document.querySelectorAll('.countdown-number');
+      countdownElements.forEach(element => {
+        element.textContent = '00';
+      });
+
+      const countdownTimer = document.getElementById('countdown-timer');
+      if (countdownTimer) {
+        countdownTimer.innerHTML = '<div class="event-ended">Event has started!</div>';
+      }
     }
   }
 
   // Update countdown every second
-  // setInterval(updateCountdown, 1000);
-  // updateCountdown(); // Initial call
+  setInterval(updateCountdown, 1000);
+  updateCountdown(); // Initial call
+
+  // Gallery orientation detection and lazy loading
+  const galleryItems = document.querySelectorAll('.gallery-item');
+  if (galleryItems.length) {
+    galleryItems.forEach((item) => {
+      const img = item.querySelector('img');
+      if (img) {
+        // Add lazy loading
+        img.setAttribute('loading', 'lazy');
+        img.setAttribute('decoding', 'async');
+        
+        const detectOrientation = () => {
+          const width = img.naturalWidth || img.width;
+          const height = img.naturalHeight || img.height;
+          
+          if (width && height) {
+            // Remove existing orientation classes
+            item.classList.remove('landscape', 'portrait');
+            
+            // Determine orientation based on aspect ratio
+            const aspectRatio = width / height;
+            if (aspectRatio > 1.2) {
+              item.classList.add('landscape');
+            } else if (aspectRatio < 0.8) {
+              item.classList.add('portrait');
+            }
+            // Square images (0.8 <= ratio <= 1.2) get no class, use default styling
+          }
+        };
+
+        if (img.complete && img.naturalWidth) {
+          detectOrientation();
+        } else {
+          img.addEventListener('load', detectOrientation, { once: true });
+        }
+      }
+    });
+  }
 
   // Add keyboard navigation support
   document.addEventListener("keydown", function (e) {

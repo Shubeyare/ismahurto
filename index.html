@@ -16,6 +16,17 @@
     />
   </head>
   <body>
+    <!-- Navigation -->
+    <nav class="author-nav">
+      <div class="nav-container">
+        <a href="index.html" class="nav-logo">Ismahurto</a>
+        <div class="nav-links">
+          <a href="index.html" class="nav-link active">Event</a>
+          <a href="author.html" class="nav-link">Author</a>
+        </div>
+      </div>
+    </nav>
+
     <div class="hero-container">
       <!-- Background Pattern -->
       <div class="background-pattern"></div>
@@ -59,13 +70,32 @@
             <!-- Main Title -->
             <h1 class="main-title">
               <span class="title-line-1">Ismahurto</span>
-              <span class="title-line-2">Book Launch</span>
+              <span class="title-line-2">About the book</span>
             </h1>
 
             <!-- Tagline -->
             <p class="tagline">
-              "Safar taariikheed koobsaday qiso jacayl, iyo hal-adayga dadka
-              Soomaaliyeed"
+              Buuga Ismahurto waxa uu ku saabsan yahay qisooyin jacayl,
+              dhibaatooyinkii dalka ka dhacay, iyo taariikho Soomaaliyeed intii
+              u dhaxaysay 1990-kii ilaa 1998-kii. <br /><br />
+
+              Waqtigaas waxa uu ahaa mid ka mid ah xilliyada ugu dhibaatada
+              badan ee taariikhda Soomaaliya, isaga oo werinaya dagaalo sokeeye,
+              bur-bur bulsho, iyo ku xadggudbidda xuquuqda aadanaha, laakiin
+              sida oo kale waxa uu muujinayaa sida jacaylka iyo deriswanaaggu ay
+              u noqdeen qaar ka mid ah xoogaga ugu muhiimsan ee dadka ka
+              caawinaya in ay ka gudbaan xiliyadaaas adag.<br /><br />
+
+              Marka aan ka hadlayno sheeko jacayl, waxaa laga yaabaa in
+              maskaxdeenna ay u soo dhawaato aragtida ah in jacaylku uu yahay
+              wax sahlan, farxad leh, oo aan dhibaato lahayn, khiyaa-no mooyee
+              aan si kale na la isu waayi karin ama la gu midoo-bi karo rafaad
+              la'aan. Si kastaba ha ahaatee, buuggan waxa uu muujinayaa in
+              jacaylku mararka qaar uu la kulmo caqabado waaweyn, iyada oo dadku
+              ay u baahan yihiin in ay la qabsadaan xaaladaha adag ee nolosha.
+              Dhawrista jacaylka ayaa ah mid ka mid ah arrimaha ugu muhiimsan ee
+              lagu muujinayo buuggan, waxaana uu qayaxayaa sida jacaylka u noqon
+              karo il rejo iyo farxadeed xitaa xilliyada ugu madow.
             </p>
 
             <!-- Event Details -->
@@ -74,7 +104,33 @@
                 <i class="fas fa-calendar-check"></i>
                 <div class="detail-content">
                   <span class="detail-label">Date</span>
-                  <span class="detail-value">October 9, 2025 | 6:00 PM</span>
+                  <span class="detail-value">October 16, 2025 | 6:30 PM</span>
+                </div>
+              </div>
+
+              <!-- Countdown Timer -->
+              <div class="detail-item countdown-item">
+                <i class="fas fa-clock"></i>
+                <div class="detail-content">
+                  <span class="detail-label">Time Remaining</span>
+                  <div id="countdown-timer" class="countdown-display">
+                    <div class="countdown-segment">
+                      <span class="countdown-number" id="days">00</span>
+                      <span class="countdown-label">Days</span>
+                    </div>
+                    <div class="countdown-segment">
+                      <span class="countdown-number" id="hours">00</span>
+                      <span class="countdown-label">Hours</span>
+                    </div>
+                    <div class="countdown-segment">
+                      <span class="countdown-number" id="minutes">00</span>
+                      <span class="countdown-label">Minutes</span>
+                    </div>
+                    <div class="countdown-segment">
+                      <span class="countdown-number" id="seconds">00</span>
+                      <span class="countdown-label">Seconds</span>
+                    </div>
+                  </div>
                 </div>
               </div>
 
@@ -82,7 +138,7 @@
                 <i class="fas fa-map-marker-alt"></i>
                 <div class="detail-content">
                   <span class="detail-label">Location</span>
-                  <span class="detail-value">DreamPoint Hall, Garowe</span>
+                  <span class="detail-value">Gaalkacyo</span>
                 </div>
               </div>
 
@@ -150,12 +206,191 @@
       </div>
     </section>
 
+    <!-- Testimonials / Gallery Section -->
+    <section class="testimonials-gallery" id="testimonials">
+      <div class="gallery-container">
+        <div class="gallery-grid">
+          <!-- Responsive gallery with landscape/portrait detection -->
+          <div class="gallery-item">
+            <img
+              src="testimonials-gallery/sawirka1.jpg"
+              alt="Testimonial image 1"
+            />
+          </div>
+          <div class="gallery-item">
+            <img
+              src="testimonials-gallery/sawirka2.jpg"
+              alt="Testimonial image 2"
+            />
+          </div>
+          <div class="gallery-item">
+            <img
+              src="testimonials-gallery/sawirka3.jpg"
+              alt="Testimonial image 3"
+            />
+          </div>
+          <div class="gallery-item">
+            <img
+              src="testimonials-gallery/sawirka4.jpg"
+              alt="Testimonial image 4"
+            />
+          </div>
+          <div class="gallery-item">
+            <img
+              src="testimonials-gallery/sawirka6.jpg"
+              alt="Testimonial image 6"
+            />
+          </div>
+          <div class="gallery-item">
+            <img
+              src="testimonials-gallery/sawirka7.jpg"
+              alt="Testimonial image 7"
+            />
+          </div>
+          <div class="gallery-item">
+            <img
+              src="testimonials-gallery/sawirka8.jpg"
+              alt="Testimonial image 8"
+            />
+          </div>
+          <div class="gallery-item">
+            <img
+              src="testimonials-gallery/sawirka9.jpg"
+              alt="Testimonial image 9"
+            />
+          </div>
+          <div class="gallery-item">
+            <img
+              src="testimonials-gallery/sawirka10.jpg"
+              alt="Testimonial image 10"
+            />
+          </div>
+          <div class="gallery-item">
+            <img
+              src="testimonials-gallery/sawirka12.jpg"
+              alt="Testimonial image 12"
+            />
+          </div>
+          <div class="gallery-item">
+            <img
+              src="testimonials-gallery/sawirka13.jpg"
+              alt="Testimonial image 13"
+            />
+          </div>
+          <div class="gallery-item">
+            <img
+              src="testimonials-gallery/sawirka14.jpg"
+              alt="Testimonial image 14"
+            />
+          </div>
+          <div class="gallery-item">
+            <img
+              src="testimonials-gallery/sawirka15.jpg"
+              alt="Testimonial image 15"
+            />
+          </div>
+          <div class="gallery-item">
+            <img
+              src="testimonials-gallery/sawirka16.jpg"
+              alt="Testimonial image 16"
+            />
+          </div>
+          <div class="gallery-item">
+            <img
+              src="testimonials-gallery/sawirka17.jpg"
+              alt="Testimonial image 17"
+            />
+          </div>
+          <div class="gallery-item">
+            <img
+              src="testimonials-gallery/sawirka18.jpg"
+              alt="Testimonial image 18"
+            />
+          </div>
+          <div class="gallery-item">
+            <img
+              src="testimonials-gallery/sawirka19.jpg"
+              alt="Testimonial image 19"
+            />
+          </div>
+          <div class="gallery-item">
+            <img
+              src="testimonials-gallery/sawirka20.jpg"
+              alt="Testimonial image 20"
+            />
+          </div>
+          <div class="gallery-item">
+            <img
+              src="testimonials-gallery/sawirka21.jpg"
+              alt="Testimonial image 21"
+            />
+          </div>
+          <div class="gallery-item">
+            <img
+              src="testimonials-gallery/sawirka22.jpg"
+              alt="Testimonial image 22"
+            />
+          </div>
+          <div class="gallery-item">
+            <img
+              src="testimonials-gallery/sawirka23.jpg"
+              alt="Testimonial image 23"
+            />
+          </div>
+          <div class="gallery-item">
+            <img
+              src="testimonials-gallery/sawirka24.jpg"
+              alt="Testimonial image 24"
+            />
+          </div>
+          <div class="gallery-item">
+            <img
+              src="testimonials-gallery/sawirka25.jpg"
+              alt="Testimonial image 25"
+            />
+          </div>
+          <div class="gallery-item">
+            <img
+              src="testimonials-gallery/sawirka26.jpg"
+              alt="Testimonial image 26"
+            />
+          </div>
+          <div class="gallery-item">
+            <img
+              src="testimonials-gallery/sawirka27.jpg"
+              alt="Testimonial image 27"
+            />
+          </div>
+          <div class="gallery-item">
+            <img
+              src="testimonials-gallery/sawirka28.jpg"
+              alt="Testimonial image 28"
+            />
+          </div>
+          <div class="gallery-item">
+            <img
+              src="testimonials-gallery/sawirka29.jpg"
+              alt="Testimonial image 29"
+            />
+          </div>
+          <div class="gallery-item">
+            <img
+              src="testimonials-gallery/sawirka30.jpg"
+              alt="Testimonial image 30"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
     <!-- Copyright Section -->
     <footer class="copyright-section">
       <div class="copyright-container">
         <div class="copyright-content">
           <div class="copyright-text">
-            <p>&copy; 2025 Ismahurto Book. All rights reserved.</p>
+            <p>&copy; 2025 Ismahurto. All rights reserved.</p>
             <p class="author-credit">By Maxamed Ciise Cismaan</p>
           </div>
           <div class="copyright-links">
